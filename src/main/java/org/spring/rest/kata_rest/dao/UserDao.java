@@ -21,5 +21,6 @@ public interface UserDao {
 
     Role findRoleByName(String name);
 
+    void addRole(Role role);
 }
 

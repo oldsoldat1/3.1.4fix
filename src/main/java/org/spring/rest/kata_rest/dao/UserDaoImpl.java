@@ -61,4 +61,9 @@ public class UserDaoImpl implements UserDao {
             return null;
         }
     }
+
+    @Override
+    public void addRole(Role role) {
+        entityManager.persist(role);
+    }
 }
